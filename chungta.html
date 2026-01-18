@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<!-- saved from url=(0053)https://annq318.github.io/html_css_hackathon_06/#book -->
+<html lang="vi"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>Nơi chứng minh tình yêu của chúng ta?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=League+Script&family=Macondo&family=Meie+Script&family=Monsieur+La+Doulaise&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <style>
+        .lavishly-yours-regular {
+            font-family: "Lavishly Yours", cursive;
+            font-weight: 400;
+            font-style: normal;
+            font-size: 42px;
+            }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #FFF5F6;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            width: 1000px;
+            margin: 0 auto;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background-color: #E1A6AD;
+            color:#FFFFFF;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        header .container {
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        nav a {
+            color: #F8F9FA;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ===== BANNER ===== */
+        .banner {
+            margin-top: 110px;
+            position: relative;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .banner-text {
+            position: absolute;
+            top: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background-color: rgba(132, 74, 74, 0.6);
+            color: white;
+            padding: 20px;
+            width: 1000px;
+            text-align: center;
+        }
+
+        /* ===== SECTION ===== */
+        .section {
+            background-color: white;
+            width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 20px;
+        }
+
+        .section h2 {
+            color: #A36D74;
+        }
+
+        /* ===== TOUR LIST ===== */
+        .tour-list {
+            text-align: center;
+        }
+
+        .tour {
+            width: 220px;
+            display: inline-block;
+            margin: 10px;
+            border: 1px solid #D48C94;
+            background-color: #FFF5F6;
+            vertical-align: top;
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tour:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .tour img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+
+        .tour p {
+            margin: 5px 0;
+            color: #6D4C41;
+        }
+
+        .tag {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            background-color: orange;
+            color: white;
+            padding: 3px 6px;
+            font-size: 12px;
+        }
+        .cta-button {
+              display: inline-block;
+              padding: 15px 35px;
+              background-color: #d7b649;
+              color: #594d2c;
+              text-decoration: none;
+              border-radius: 30px;
+              font-weight: bold;
+              transition: all 0.3s ease;
+              box-shadow: 0 4px 15px rgba(86, 50, 96, 0.4);
+            }
+            .cta-button:hover {
+              background-color: #ffb700;
+              transform: translateY(-3px) scale(1.05);
+              box-shadow: 0 6px 20px rgba(120, 118, 15, 0.6);
+            }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #e1a6ad;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <h1 class="lavishly-yours-regular" style="margin-top: 0;">🌿 Những Khoảnh Khắc - Câu Chuyện Của Đôi Ta ✨</h1>
+            <nav>
+                <a href="#cute">Chuyện chúng mình</a>
+                <a href="#tour">Khoảnh khắc đáng nhớ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- BANNER -->
+    <div class="banner" id="home">
+        <img src="./img/Screenshot 2026-01-17 190531.png">
+        <div class="banner-text"  id="cute">
+            <h2>Gói Gém Kỷ Niệm – Viết Tiếp Tương Lai</h2>
+            <p><i>Chúng ta đã cùng nhau đi qua những ngày tháng rực rỡ nhất của tuổi trẻ</i></p>
+        </div>
+    </div>
+
+    <!-- GIỚI THIỆU -->
+    <div class="section">
+        <h2>📖 Chuyện Chúng Mình</h2>
+        <p>
+            Trang web này là nơi lưu giữ những mảnh ghép cảm xúc, những tiếng cười và cả những lời hứa , kỉ niệm mà Lê Vân Anh và Nguyễn Văn Thuận dành cho nhau 💖 
+            <br><br id="tour">Hy vọng anh sẽ nhớ và lưu giữ nó, nếu có thêm ảnh em sẽ cập nhật thêm vào trang này nha ^^ Yêu anh ❤️
+            <br><br><b>Ngày quen nhau :</b>  12/08/2025
+        </p>
+    </div>
+
+    <!-- DANH SÁCH TOUR -->
+    <div class="section" >
+        <h2>📸 Khoảnh Khắc Đáng Nhớ Theo Thời Gian </h2>
+
+        <div class="tour-list">
+            
+            <div class="tour">
+                <img src="./img/gap.jfif">
+                <p><b>12 / 10 / 2025</b></p>
+                <p>Lần đầu mình gặp nhau nè ^^</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/nắm.png">
+                <p><b>12 / 10 / 2025</b></p>
+                <p>Lần đầu được nắm tay</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/quà.png">
+                <p><b>12 / 10 / 2025</b></p>
+                <p>Quà anh tặng em hôm ấy >< </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/f871a827-aa89-4f27-9399-e983521723d2.jfif">
+                <p><b>13 / 10 / 2025</b></p>
+                <p>Chụp anh về nhà mới sửa </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/0bfad6ef-4042-4deb-b96c-651bc679b882.jfif">
+                <p><b>17 / 10 / 2025</b></p>
+                <p>Chúng ta là khoai tây 😆 </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/20251104-150400.jpg">
+                <p><b>01 / 11 / 2025</b></p>
+                <p>Đi chơi lần hai cùng người ấy</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/lau.png">
+                <p><b>01 / 11 / 2025</b></p>
+                <p>Lau chân cho béee </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/moa.png">
+                <p><b>01 / 11 / 2025</b></p>
+                <p>moaaaa </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/CCCD.png">
+                <p><b>01 / 11 / 2025</b></p>
+                <p>Đi vay nặng lãi đây =)) </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/cưngg.png">
+                <p><b>03 / 11 / 2025</b></p>
+                <p>Hẹ hẹ </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/tô.jfif">
+                <p><b>07 / 11 / 2025</b></p>
+                <p>Tô tranh tặng anh :> </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/eh.png">
+                <p><b>22 / 11 / 2025</b></p>
+                <p>Ngơ ngơ không biết vợ ở đâu </p>
+            </div>
+            
+            <div class="tour">
+                <img src="./img/nắmm.jfif">
+                <p><b>22 / 11 / 2025</b></p>
+                <p>Đi chơi lần 3 nha=)) </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/th.png">
+                <p><b>22 / 11 / 2025</b></p>
+                <p>Cuteee </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/53089042-8341-40a3-a54d-cb2f84f179f2.jfif">
+                <p><b>22 / 11 / 2025</b></p>
+                <p>Vèoooo </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/ppp.png">
+                <p><b>22 / 11 / 2025</b></p>
+                <p>Móc khóa anh tặng :> </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/oô.png">
+                <p><b>30 / 11 / 2025</b></p>
+                <p>=))) cưng </p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/ngáp.png">
+                <p><b>09 / 12 / 2025</b></p>
+                <p>Ối giồi ôi ngáp</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/xe.jfif">
+                <p><b>27 / 12 / 2025</b></p>
+                <p>Hai taaa đi chơi lần 4</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/gương.jfif">
+                <p><b>27 / 12 / 2025</b></p>
+                <p>Ê ảnh này đệppp</p>
+            </div>
+
+            <div class="tour">
+                <img src="./img/cười.jfif">
+                <p><b>27 / 12 / 2025</b></p>
+                <p>tuiii và anhhh</p>
+            </div>
+            
+            <br><br><br>
+        </div>
+    </div>
+    <p style="text-align: center;" class="lavishly-yours-regular">Hãy luôn nhớ đến những khoảnh khắc này nhé tình yêu cụa tuiii !!!</p>
+    <div style="text-align: center;">
+        <a href="index.html" class="cta-button" style="margin-right: 50px;">Click để về trang đầu</a>
+        <a href="yes.html" class="cta-button" style="margin-right: 50px;">Click để về trang hy vọng</a>
+        <a href="bye.html" class="cta-button">Click để đến trang cuối</a>
+    </div>
+            <br><br><br>
+    <footer>
+        © Vân Anh tặng Thuận :3
+    </footer>
+    
+</body></html>

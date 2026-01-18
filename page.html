@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dành cho anh!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=League+Script&family=Macondo&family=Meie+Script&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+        .lavishly-yours-regular {
+          font-family: "Lavishly Yours", cursive;
+          font-weight: 400;
+          font-style: normal;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Arial", sans-serif;
+            background-color: rgb(61, 13, 13);
+            color: #ffffff;
+        }
+
+        .header {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: #B71C1C;
+            color: #FFD700;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: "🌼";
+            position: absolute;
+            font-size: 100px;
+            top: -20px;
+            left: 5%;
+            transform: rotate(-15deg);
+        }
+
+        .header::after {
+            content: "🌺";
+            position: absolute;
+            font-size: 80px;
+            bottom: -10px;
+            right: 10%;
+            transform: rotate(15deg);
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 15px 35px;
+            background-color: #FFC107;
+            color: #3E2723;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4);
+        }
+        .cta-button:hover {
+            background-color: #ff6b9d;
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.6);
+        }
+        .cute {
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+        .cute:hover {
+            background-color: #ff6b9d;
+            transform: translateY(-6px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.6);
+        }
+        
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .planet-card {
+            background-color: #2C1810;
+            border: 2px solid #AF9500;
+            border-radius: 15px;
+            padding: 30px;
+            margin-bottom: 30px;
+            position: relative;
+            transition: all 0.4s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .planet-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 15px 30px rgba(74, 105, 189, 0.5);
+            border-color: #f093fb;
+        }
+
+        .planet-card h2 {
+            color: #ffd93d;
+            font-size: 32px;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+        }
+
+        .planet-card p {
+            font-size: 16px;
+            line-height: 1.6;
+            opacity: 0.95;
+        }
+
+        .icon {
+            font-size: 60px;
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            opacity: 0.3;
+            transition: all 0.3s ease;
+        }
+
+        .planet-card:hover .icon {
+            opacity: 0.6;
+            transform: rotate(360deg) scale(1.2);
+        }
+
+        .fun-fact {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left: 4px solid #E64A19;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 5px;
+            color: #ffe0b2;;
+        }
+
+        .fun-fact::before {
+            content: "🌾 ";
+            font-size: 20px;
+        }
+        .quote-box {
+            background-color: #f5576c;
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px auto;
+            text-align: center;
+            font-style: italic;
+            font-size: 20px;
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.4);
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .quote-box::before {
+            content: '"';
+            font-size: 80px;
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            opacity: 0.3;
+        }
+        .quote-box:hover {
+            background-color: #ff6b9d;
+            transform: translateY(-6px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 107, 157, 0.6);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🧨 Tết 2026 - Gửi ngàn lời yêu đến Anh 💌</h1>
+                <p class="subtitle">
+                    Nhìn lại hành trình cảm xúc, nơi từng khoảnh khắc đều là lời nhắn gửi yêu thương đến anh ><
+                </p>
+                <a href="#planets" class="cta-button">Bắt đầu khám phá</a>
+            </div>
+   
+        <div class="container">
+            <div class="planet-card" id="planets">
+                <h2>🌸 Mùa xuân và những điều mới</h2>
+                <p>
+                    Xuân về mang theo hoa nở, mang theo niềm tin vào những điều tốt đẹp. Mỗi ngày trôi qua đều có thêm một lý do để mỉm cười.
+                </p>
+                <div class="fun-fact">
+                    <strong>Note:</strong> Mùa xuân là khởi đầu cho những hành trình mới.
+                </div>
+            </div>
+
+            <div class="planet-card">
+                <h2>🧧 Không khí Tết & Những điều chưa nói</h2>
+                <p>
+                    Đường phố đông hơn, nhà nhà chuẩn bị Tết. Mỗi người bận rộn theo cách riêng, nhưng vẫn có những lúc vô thức nghĩ đến nhau phải không anh? Em tin là anh cũng vậy ^^
+                </p>
+                <div class="fun-fact">
+                    <strong>Note:</strong> Tết không ồn ào trong lòng, nhưng khiến ta nghĩ và nhớ về nhau nhiều hơn.
+                </div>
+            </div>
+
+            <div class="planet-card">
+                <h2>🎆 Tết khác mọi năm ?</h2>
+                <p>
+                    Tết năm nay vẫn giống mọi năm. Chỉ khác là em có thêm một người để nhớ đến. Và rằng câu hỏi luôn đặt ra trong đầu em : "Khi nào gặp lại anh ^^?"
+                </p>
+                <div class="fun-fact">
+                    <strong>Note:</strong> Tết không thay đổi nhưng cảm xúc mỗi người thì thay đổi theo thời gian.
+                </div>
+            </div>
+
+            <br> <br> <p style="font-size: 30px;">Vì vậy điều em hy vọng rằng...</p>
+            <div class="quote-box">
+                Sau Tết và tương lai chúng ta có thể gặp nhau nhiều hơn :> Được không anh?
+            </div>
+            <div style="text-align: center;">
+                <a class="cute" style="margin: 5px 10px 10px 10px ;border-radius: 30px;padding: 15px; background-color: #c8cc92; text-decoration: none ; color: rgb(0, 0, 0);" href="yes.html">Có, Tất nhiên rồi!</a>
+                <a class="cute" style="margin: 5px 10px 10px 10px ;border-radius: 30px;padding: 15px; background-color: #c8cc92; text-decoration: none ; color: rgb(0, 0, 0);"  href="no.html">Không, Anh không chắc nữa</a>
+            </div>
+
+            <br><br>
+            <footer>
+                <p class="lavishly-yours-regular" style="font-size: 50px; text-align: center; ">🎉 Cảm ơn vì đã xem đến đây !!! &nbsp; Hãy trả lời câu trên !!! </p>
+            </footer>
+            <br><br>
+        </div>
+    </div>
+</body>
+</html>
